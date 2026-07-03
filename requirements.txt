@@ -1,0 +1,9 @@
+sentence-transformers==3.4.1
+chromadb>=0.6.0
+groq==0.15.0
+python-dotenv==1.0.1
+requests
+beautifulsoup4
+markdownify
+tiktoken
+streamlit

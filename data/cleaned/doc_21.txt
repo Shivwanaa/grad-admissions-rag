@@ -1,0 +1,8 @@
+Below is a curated list of links to helpful advice on applying to graduate school (or meta-advice to give to your letter-writers!) from computer science professors.
+| Phil is responsible for the video on the front page of CSrankings, which you should watch if you haven't yet (link below). | 
+| ThanhVu has written an excellent open-source book on demystifying the PhD admissions process. | 
+| Matt's site is famous for its many helpful articles giving advice on aspects of graduate school and academia, among many other things. | 
+| Shriram has an extensive page devoted to advice for PhD students, and many others in his "miscellaneous writing" section. 
+ | 
+| Vijay is responsible for the Systems Slack and edits the CSR Tales blog, "the stories behind computer science research". | 
+| Mike has put together a suite of documents comprising excellent advice for researchers and students. |

@@ -1,0 +1,167 @@
+[
+{
+"doc_id": "doc_01",
+"source_url": "https://gradschool.cornell.edu/inclusion/recruitment/prospective-students/writing-your-statement-of-purpose/",
+"description": "Cornell SOP guide",
+"topic": "sop_writing",
+"format": "official_page"
+},
+{
+"doc_id": "doc_02",
+"source_url": "https://owl.purdue.edu/owl/job_search_writing/preparing_an_application/writing_the_personal_statement/index.html",
+"description": "Purdue OWL personal statement guide",
+"topic": "sop_writing",
+"format": "official_page"
+},
+{
+  "doc_id": "doc_03",
+  "source_url": "https://gradschool.cornell.edu/admissions/prepare/",
+  "description": "Cornell application preparation guide",
+  "topic": "application_process",
+  "format": "official_page"
+},
+{
+  "doc_id": "doc_04",
+  "source_url": "https://owl.purdue.edu/owl/job_search_writing/preparing_an_application/writing_the_personal_statement/index.html",
+  "description": "Purdue OWL personal statement guide",
+  "topic": "sop_writing",
+  "format": "official_page"
+},
+{
+  "doc_id": "doc_05",
+  "source_url": "https://grad.berkeley.edu/admissions/steps-to-apply/",
+  "description": "Berkeley application process guide",
+  "topic": "application_process",
+  "format": "official_page"
+},
+{
+"doc_id": "doc_06",
+"source_url": "https://www.eecs.mit.edu/academics/graduate-programs/admission-process/",
+"description": "MIT EECS admissions process",
+"topic": "admissions",
+"format": "official_page"
+},
+{
+"doc_id": "doc_07",
+"source_url": "https://cs.stanford.edu/admissions/graduate-admissions",
+"description": "Stanford CS admissions",
+"topic": "admissions",
+"format": "official_page"
+},
+{
+"doc_id": "doc_08",
+"source_url": "https://www.cs.cmu.edu/academics/phd-admissions",
+"description": "CMU SCS PhD admissions",
+"topic": "admissions",
+"format": "official_page"
+},
+{
+"doc_id": "doc_09",
+"source_url": "https://eecs.berkeley.edu/academics/graduate/admissions",
+"description": "Berkeley EECS admissions",
+"topic": "admissions",
+"format": "official_page"
+},
+{
+"doc_id": "doc_10",
+"source_url": "https://www.cs.princeton.edu/graduate/admissions",
+"description": "Princeton CS admissions",
+"topic": "admissions",
+"format": "official_page"
+},
+
+{
+"doc_id": "doc_11",
+"source_url": "https://www.nsfgrfp.org/applicants/application-resources/",
+"description": "NSF GRFP application resources",
+"topic": "funding",
+"format": "official_page"
+},
+{
+"doc_id": "doc_12",
+"source_url": "https://www.alexhunterlang.com/nsf-fellowship",
+"description": "NSF fellowship strategy guide",
+"topic": "funding",
+"format": "blog_post"
+},
+
+{
+"doc_id": "doc_13",
+"source_url": "https://grad.berkeley.edu/admissions/faq/",
+"description": "Berkeley graduate admissions FAQ",
+"topic": "faq",
+"format": "official_page"
+},
+{
+"doc_id": "doc_14",
+"source_url": "https://gradschool.cornell.edu/admissions/prepare/questions/",
+"description": "Cornell admissions FAQ",
+"topic": "faq",
+"format": "official_page"
+},
+
+{
+"doc_id": "doc_15",
+"source_url": "https://educationusa.state.gov/your-5-steps-us-study",
+"description": "EducationUSA studying in the US guide",
+"topic": "international_students",
+"format": "government_page"
+},
+{
+"doc_id": "doc_16",
+"source_url": "https://educationusa.state.gov/your-5-steps-us-study/apply-your-student-visa",
+"description": "EducationUSA student visa process",
+"topic": "international_students",
+"format": "government_page"
+},
+
+{
+"doc_id": "doc_17",
+"source_url": "https://www.cmu.edu/fso/",
+"description": "CMU funding and financial support resources",
+"topic": "funding",
+"format": "official_page"
+},
+
+{
+"doc_id": "doc_18",
+"source_url": "https://gradschool.cornell.edu/financial-support/",
+"description": "Cornell graduate funding and assistantships",
+"topic": "funding",
+"format": "official_page"
+},
+{
+  "doc_id": "doc_19",
+  "source_url": "https://writeivy.com/structure-is-magic-a-guide-to-the-graduate-sop/",
+  "description": "Comprehensive graduate SOP guide",
+  "topic": "sop_writing",
+  "format": "blog_post"
+},
+{
+  "doc_id": "doc_20",
+  "source_url": "https://writeivy.com/how-to-write-your-grad-school-statement-of-purpose/",
+  "description": "Detailed statement of purpose tutorial",
+  "topic": "sop_writing",
+  "format": "blog_post"
+},
+{
+  "doc_id": "doc_21",
+  "source_url": "https://csrankings.org/advice.html",
+  "description": "Advice for applying to CS PhD programs",
+  "topic": "phd_admissions",
+  "format": "official_page"
+},
+{
+  "doc_id": "doc_22",
+  "source_url": "https://www.alexhunterlang.com/nsf-fellowship",
+  "description": "Extensive NSF fellowship guide",
+  "topic": "funding",
+  "format": "blog_post"
+},{
+  "doc_id": "doc_23",
+  "source_url": "https://writeivy.com/category/graduate-school/",
+  "description": "Graduate school admissions advice archive",
+  "topic": "graduate_admissions",
+  "format": "blog_post"
+}
+]
